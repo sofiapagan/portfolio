@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-I am a senior studying Business Analytics with a concentration in Marketing at the University of Delaware. I want to become a Marketing Analyst!
+I am a senior studying Business Analytics with a concentration in Marketing at the University of Delaware. I want to become a Marketing Analyst.
 
 ## My skills
 
